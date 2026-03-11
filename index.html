@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Pokédex</h1>
+        <p>Busca y explora Pokémon</p>
+    </header>
+
+    <!-- Buscador -->
+    <div class="buscador">
+        <input type="text" id="inputBuscar" placeholder="Nombre o número (ej: pikachu, 25)">
+        <button id="btnBuscar">Buscar</button>
+        <button id="btnTodos" class="btn-secundario">Ver todos</button>
+    </div>
+    
+    <!-- Filtro por tipo -->
+    <div class="filtro">
+        <label for="selectTipo">Filtrar por tipo:</label>
+        <select id="selectTipo">
+            <option value="">-- Todos --</option>
+        </select>
+    </div>
+    
+    <!-- Mensajes de error -->
+    <p id="error" class="error" hidden></p>
+    
+    <!-- Mensaje de cargando -->
+    <p id="cargando" class="cargando" hidden>Cargando...</p>
+    
+    <!-- Lista de Pokémon -->
+    <div id="listaPokemon" class="lista"></div>
+
+   
+    <script src="app.js"></script>
+</body>
+</html>
